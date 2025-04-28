@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reaction Diffusion Forge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Reaction Diffusion Forge</h1>
+      <p>Gray-Scott style chemical pattern engine with live feed/kill tuning and brush painting.</p>
+    </header>
+
+    <section class="controls">
+      <label>Feed <input id="feed" type="range" min="0.01" max="0.09" step="0.001" value="0.036" /></label>
+      <label>Kill <input id="kill" type="range" min="0.03" max="0.075" step="0.001" value="0.064" /></label>
+      <label>Da <input id="da" type="range" min="0.5" max="1.5" step="0.01" value="1.00" /></label>
+      <label>Db <input id="db" type="range" min="0.2" max="1.0" step="0.01" value="0.50" /></label>
+      <label>Brush <input id="brush" type="range" min="2" max="24" value="9" /></label>
+      <button id="seed">Seed Noise</button>
+      <button id="clear">Clear</button>
+      <button id="pause">Pause</button>
+      <span id="status">Running</span>
+    </section>
+
+    <canvas id="sim" width="1120" height="620"></canvas>
+
+    <section id="metrics" class="metrics"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
